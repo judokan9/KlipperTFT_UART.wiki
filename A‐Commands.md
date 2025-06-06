@@ -27,3 +27,4 @@
 | A24     | Preheat for ABS                                 | None                                                         |
 | A25     | Cool down the printer                           | None                                                         |
 | A26     | Refresh the list of G-code files                | None                                                         |
+| A33     | Get Build Version                               | None                                                         |
